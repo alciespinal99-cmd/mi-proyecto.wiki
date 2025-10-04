@@ -1,6 +1,6 @@
-# Bienvenido al Proyecto
-
-## Índice
-* [[Especificaciones Tecnicas]]
-* [[Instalacion]]
-* [[Guia de Usuario]]
+# Menú
+* [Home](Home)
+* [Especificaciones Técnicas](Especificaciones-Tecnicas)
+* [Instalación](Instalacion)
+* [Guía de Usuario](Guia-de-Usuario)
+* [Changelog](Changelog)
