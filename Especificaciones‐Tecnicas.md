@@ -1,0 +1,1 @@
+# Especificaciones Técnicas\nAquí van los requisitos y la arquitectura).
