@@ -1,0 +1,1 @@
+archivo especial para la navegación lateral.
